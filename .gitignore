@@ -1,0 +1,18 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Heavy print / temporary render artifacts (generated on demand)
+*.tif
+*.tiff
+_preview_*.html
+_render_*.html
+_temp_*/
+generated_pure_code_assets/
+
+# OS metadata
+.DS_Store
+Thumbs.db

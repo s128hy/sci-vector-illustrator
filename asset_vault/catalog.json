@@ -1,0 +1,378 @@
+{
+  "version": "2.0-zero-genai",
+  "updated_at": "2026-12-06T14:16:13",
+  "assets": [
+    {
+      "id": "butterfly_wing_silver",
+      "category": "bio_prototypes",
+      "zh_name": "珠光银蓝蝴蝶鳞翅",
+      "en_name": "Iridescent Butterfly Wing Specimen",
+      "tags": [
+        "butterfly",
+        "wing",
+        "photonic",
+        "蝴蝶",
+        "蝶翼",
+        "光子晶体"
+      ],
+      "aliases": [
+        "q1_4"
+      ],
+      "rel_path": "01_生物原型_BioPrototypes/butterfly_wing_silver.png",
+      "width": 1024,
+      "height": 1024,
+      "source_type": "procedural_3d",
+      "shape_hint": "rect",
+      "added_at": "2026-12-06"
+    },
+    {
+      "id": "diatom_silica_shell",
+      "category": "bio_prototypes",
+      "zh_name": "硅藻多孔生物硅壳",
+      "en_name": "Siliceous Pennate Diatom Frustule",
+      "tags": [
+        "diatom",
+        "frustule",
+        "biosilica",
+        "硅藻",
+        "生物硅"
+      ],
+      "aliases": [
+        "q1_5"
+      ],
+      "rel_path": "01_生物原型_BioPrototypes/diatom_silica_shell.png",
+      "width": 1024,
+      "height": 1024,
+      "source_type": "procedural_3d",
+      "shape_hint": "rect",
+      "added_at": "2026-12-06"
+    },
+    {
+      "id": "leaf_green_broad",
+      "category": "bio_prototypes",
+      "zh_name": "翠绿阔叶标本",
+      "en_name": "Broad Green Plant Leaf",
+      "tags": [
+        "leaf",
+        "leaves",
+        "plant",
+        "叶片",
+        "树叶",
+        "植物",
+        "biotemplate"
+      ],
+      "aliases": [
+        "q1_1"
+      ],
+      "rel_path": "01_生物原型_BioPrototypes/leaf_green_broad.png",
+      "width": 1024,
+      "height": 1024,
+      "source_type": "procedural_3d",
+      "shape_hint": "rect",
+      "added_at": "2026-12-06"
+    },
+    {
+      "id": "pine_wood_cube",
+      "category": "bio_prototypes",
+      "zh_name": "松木多孔年轮方块",
+      "en_name": "Pine Wood Porous Cube",
+      "tags": [
+        "wood",
+        "timber",
+        "cellulose",
+        "木材",
+        "松木",
+        "木块",
+        "vascular"
+      ],
+      "aliases": [
+        "q1_2"
+      ],
+      "rel_path": "01_生物原型_BioPrototypes/pine_wood_cube.png",
+      "width": 1024,
+      "height": 1024,
+      "source_type": "procedural_3d",
+      "shape_hint": "rect",
+      "added_at": "2026-12-06"
+    },
+    {
+      "id": "pollen_spiky_sphere",
+      "category": "bio_prototypes",
+      "zh_name": "金黄刺状花粉微球",
+      "en_name": "Golden Echinulate Pollen Microsphere",
+      "tags": [
+        "pollen",
+        "spore",
+        "microsphere",
+        "花粉",
+        "孢子",
+        "微球"
+      ],
+      "aliases": [
+        "q1_3"
+      ],
+      "rel_path": "01_生物原型_BioPrototypes/pollen_spiky_sphere.png",
+      "width": 1024,
+      "height": 1024,
+      "source_type": "procedural_3d",
+      "shape_hint": "rect",
+      "added_at": "2026-12-06"
+    },
+    {
+      "id": "muffle_furnace_pyrolysis",
+      "category": "reactors_synthesis",
+      "zh_name": "高温马弗炉煅烧热解",
+      "en_name": "Laboratory Muffle Furnace Pyrolysis",
+      "tags": [
+        "furnace",
+        "pyrolysis",
+        "calcination",
+        "马弗炉",
+        "煅烧",
+        "热解"
+      ],
+      "aliases": [
+        "q2_1"
+      ],
+      "rel_path": "02_反应器与制备_Reactors/muffle_furnace_pyrolysis.png",
+      "width": 1024,
+      "height": 1024,
+      "source_type": "procedural_3d",
+      "shape_hint": "rect",
+      "added_at": "2026-12-06"
+    },
+    {
+      "id": "carbon_porous_cube",
+      "category": "porous_nanostructures",
+      "zh_name": "暗黑碳化多级多孔块体",
+      "en_name": "Carbonized Porous Monolith Cube",
+      "tags": [
+        "carbon",
+        "porous",
+        "monolith",
+        "scaffold",
+        "多孔碳",
+        "碳块"
+      ],
+      "aliases": [
+        "q2_2"
+      ],
+      "rel_path": "03_多孔与纳米结构_Nanostructures/carbon_porous_cube.png",
+      "width": 1024,
+      "height": 1024,
+      "source_type": "procedural_3d",
+      "shape_hint": "rect",
+      "added_at": "2026-12-06"
+    },
+    {
+      "id": "nanosheets_magnifier_blue",
+      "category": "porous_nanostructures",
+      "zh_name": "多级蓝色纳米片与放大镜",
+      "en_name": "Layered Porous Nanosheets with Magnifier",
+      "tags": [
+        "nanosheet",
+        "hierarchy",
+        "multiscale",
+        "magnifier",
+        "纳米片",
+        "多级孔"
+      ],
+      "aliases": [
+        "q2_3"
+      ],
+      "rel_path": "03_多孔与纳米结构_Nanostructures/nanosheets_magnifier_blue.png",
+      "width": 1024,
+      "height": 1024,
+      "source_type": "procedural_3d",
+      "shape_hint": "rect",
+      "added_at": "2026-12-06"
+    },
+    {
+      "id": "atomic_lattice_co2_rxn",
+      "category": "molecules_catalysis",
+      "zh_name": "原子晶格活性位点催化转化",
+      "en_name": "Atomic Catalyst Lattice Gas Conversion",
+      "tags": [
+        "co2",
+        "ch4",
+        "c2",
+        "catalysis",
+        "lattice",
+        "active_site",
+        "催化",
+        "活性位点"
+      ],
+      "aliases": [
+        "q3_4"
+      ],
+      "rel_path": "04_分子与表面催化_Catalysis/atomic_lattice_co2_rxn.png",
+      "width": 1024,
+      "height": 1024,
+      "source_type": "procedural_3d",
+      "shape_hint": "rect",
+      "added_at": "2026-12-06"
+    },
+    {
+      "id": "cutaway_pore_diffusion",
+      "category": "light_heat_transport",
+      "zh_name": "剖切孔道气体传质流线",
+      "en_name": "Cutaway Porous Mass Transport Streamlines",
+      "tags": [
+        "diffusion",
+        "mass_transport",
+        "pore",
+        "streamline",
+        "传质",
+        "扩散"
+      ],
+      "aliases": [
+        "q3_3"
+      ],
+      "rel_path": "05_光热与传质物理_Transport/cutaway_pore_diffusion.png",
+      "width": 1024,
+      "height": 1024,
+      "source_type": "procedural_3d",
+      "shape_hint": "rect",
+      "added_at": "2026-12-06"
+    },
+    {
+      "id": "porous_thermal_heatmap_cube",
+      "category": "light_heat_transport",
+      "zh_name": "多孔催化剂局域热梯度块",
+      "en_name": "Porous Catalyst Thermal Gradient Cube",
+      "tags": [
+        "heat",
+        "photothermal",
+        "temperature",
+        "gradient",
+        "热局域",
+        "光热"
+      ],
+      "aliases": [
+        "q3_2"
+      ],
+      "rel_path": "05_光热与传质物理_Transport/porous_thermal_heatmap_cube.png",
+      "width": 1024,
+      "height": 1024,
+      "source_type": "procedural_3d",
+      "shape_hint": "rect",
+      "added_at": "2026-12-06"
+    },
+    {
+      "id": "solar_light_scattering_pillars",
+      "category": "light_heat_transport",
+      "zh_name": "太阳光多重散射微柱阵",
+      "en_name": "Solar Light Trapping Micro-Pillar Array",
+      "tags": [
+        "light",
+        "solar",
+        "scattering",
+        "photon",
+        "光捕获",
+        "多重散射"
+      ],
+      "aliases": [
+        "q3_1"
+      ],
+      "rel_path": "05_光热与传质物理_Transport/solar_light_scattering_pillars.png",
+      "width": 1024,
+      "height": 1024,
+      "source_type": "procedural_3d",
+      "shape_hint": "rect",
+      "added_at": "2026-12-06"
+    },
+    {
+      "id": "bayesian_opt_2d_heatmap",
+      "category": "ml_data_maps",
+      "zh_name": "2D贝叶斯优化响应曲面图",
+      "en_name": "2D Bayesian Optimization Contour Surface",
+      "tags": [
+        "bo",
+        "bayesian",
+        "heatmap",
+        "contour",
+        "optimization",
+        "贝叶斯优化"
+      ],
+      "aliases": [
+        "q4_2"
+      ],
+      "rel_path": "06_机器学习与优化图_ML_Maps/bayesian_opt_2d_heatmap.png",
+      "width": 1024,
+      "height": 1024,
+      "source_type": "procedural_3d",
+      "shape_hint": "full",
+      "added_at": "2026-12-06"
+    },
+    {
+      "id": "neural_network_3d_purple",
+      "category": "ml_data_maps",
+      "zh_name": "3D紫蓝多层人工神经网络",
+      "en_name": "3D Glossy Multilayer Neural Network",
+      "tags": [
+        "ml",
+        "neural_network",
+        "surrogate",
+        "ai",
+        "神经网络",
+        "机器学习"
+      ],
+      "aliases": [
+        "q4_1"
+      ],
+      "rel_path": "06_机器学习与优化图_ML_Maps/neural_network_3d_purple.png",
+      "width": 1024,
+      "height": 1024,
+      "source_type": "procedural_3d",
+      "shape_hint": "rect",
+      "added_at": "2026-12-06"
+    },
+    {
+      "id": "core_cutaway_porous_microsphere",
+      "category": "central_cores",
+      "zh_name": "深邃金黑剖切多级多孔微球核",
+      "en_name": "Cutaway Hierarchical Porous Microsphere Core",
+      "tags": [
+        "center",
+        "core",
+        "microsphere",
+        "cutaway",
+        "porous",
+        "中心核",
+        "剖切微球"
+      ],
+      "aliases": [],
+      "rel_path": "07_全景中心核_CentralCores/core_cutaway_porous_microsphere.png",
+      "width": 1024,
+      "height": 1024,
+      "source_type": "procedural_3d",
+      "shape_hint": "circle",
+      "added_at": "2026-12-06"
+    },
+    {
+      "id": "core_pearl_biovein_honeycomb",
+      "category": "central_cores",
+      "zh_name": "亮白金翠绿叶脉融合蜂窝核",
+      "en_name": "Luminous Pearl-Gold Bio-Vein & Honeycomb Core",
+      "tags": [
+        "center",
+        "core",
+        "bio",
+        "honeycomb",
+        "leaf_vein",
+        "中心核",
+        "叶脉",
+        "蜂窝"
+      ],
+      "aliases": [
+        "center"
+      ],
+      "rel_path": "07_全景中心核_CentralCores/core_pearl_biovein_honeycomb.png",
+      "width": 1024,
+      "height": 1024,
+      "source_type": "procedural_3d",
+      "shape_hint": "circle",
+      "added_at": "2026-12-06"
+    }
+  ]
+}
